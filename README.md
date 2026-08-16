@@ -17,3 +17,8 @@ git commit -m "说明" # 提交到本地仓库
 git push origin main # 推送到 GitHub
 git pull origin main # 拉取远程最新改动
 ```
+
+## 更新记录
+
+- 2026-08-16：新增 `hello.py`，并更新本说明文档（第一次走"改 → 提交 → 推送"流程）
+
